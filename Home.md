@@ -19,12 +19,13 @@ Therefore the focus will be on documenting the current progress of development a
 # User of the system
 The system will be mainly used by two user groups which can be divided into subgroups:
 * normal web user
- * single user
- * group of users (mapathon)
+  * single user
+  * group of users (mapathon)
 * admins
- * site / user admins 
- * moderators
- * technical admins
+  * site / user admins 
+  * moderators
+  * technical admins
+
 # Security
 
 # Requirements
